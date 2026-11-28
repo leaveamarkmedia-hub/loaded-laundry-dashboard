@@ -1063,6 +1063,19 @@
       "posted_at": "2026-11-24",
       "posted_at_iso": "2026-11-24T16:47:37-08:00",
       "view_count": 12000
+    },
+    {
+      "handle": "@kelseyterry",
+      "video_id": "7713060016277703950",
+      "url": "https://www.tiktok.com/@kelseyterry/video/7713060016277703950",
+      "noted_at": "2026-11-28",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "Thanksgiving day-in-life vlog; caption tags @Loaded Laundry; white Loaded bottle (pink 50-loads badge) poured into a cap at the washer in the opening hook ~0:00-0:00.5 and again ~0:08-0:08.3, then clothes loaded into the washer",
+      "rule": "default",
+      "posted_at": "2026-11-27",
+      "posted_at_iso": "2026-11-27T19:32:08-08:00",
+      "view_count": 3876
     }
   ],
   "historical_pre_baseline": [
@@ -1269,8 +1282,10 @@
     }
   },
   "last_check": {
-    "at": "2026-11-27T16:51:27-08:00",
-    "label": "Nov 27, 4:51pm PT"
+    "at": "2026-11-28T08:54:01-08:00",
+    "label": "Nov 28, 8:54am PT"
   },
-  "last_check_new_ids": 0
+  "last_check_new_ids": [
+    "7713060016277703950"
+  ]
 }
