@@ -1102,6 +1102,19 @@
       "posted_at": "2026-11-30",
       "posted_at_iso": "2026-11-30T23:59:07-08:00",
       "view_count": 195
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7714971125700103455",
+      "url": "https://www.tiktok.com/@mrkecom/video/7714971125700103455",
+      "noted_at": "2026-12-03",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "Building a business talking-head (caption: Building a business #business #sandiego #brand); talks about Loaded Laundry luxury detergent, upcoming work, better ads and organic TikTok scale; white Loaded Tahitian Vanilla bottle (50 loads) held up ~0:14-0:17",
+      "rule": "no_tag",
+      "posted_at": "2026-12-02",
+      "posted_at_iso": "2026-12-02T23:08:12-08:00",
+      "view_count": 110
     }
   ],
   "historical_pre_baseline": [
@@ -1308,8 +1321,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-02T16:50:53-08:00",
-    "label": "Dec 2, 4:50pm PT"
+    "at": "2026-12-03T08:58:11-08:00",
+    "label": "Dec 3, 8:58am PT"
   },
-  "last_check_new_ids": 0
+  "last_check_new_ids": [
+    "7714971125700103455"
+  ]
 }
