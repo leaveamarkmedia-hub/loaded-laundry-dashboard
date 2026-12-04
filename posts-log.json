@@ -1115,6 +1115,32 @@
       "posted_at": "2026-12-02",
       "posted_at_iso": "2026-12-02T23:08:12-08:00",
       "view_count": 110
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7715368557797805342",
+      "url": "https://www.tiktok.com/@mrkecom/video/7715368557797805342",
+      "noted_at": "2026-12-04",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "Street giveaway montage (caption: Just sayin #business #sandiego #brand); on-screen text 'as a small startup, never underestimate the power of giving free bottles to strangers'; white Loaded bottles packed and handed to people on the street",
+      "rule": "no_tag",
+      "posted_at": "2026-12-04",
+      "posted_at_iso": "2026-12-04T00:50:27-08:00",
+      "view_count": 95
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7715372409263492382",
+      "url": "https://www.tiktok.com/@mrkecom/video/7715372409263492382",
+      "noted_at": "2026-12-04",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "'3 years of building a laundry brand' packing/warehouse/event montage (caption: Business is wild #business #sandiego #brand); LOADED shipping boxes on the counter and Loaded bottles on an event table",
+      "rule": "no_tag",
+      "posted_at": "2026-12-04",
+      "posted_at_iso": "2026-12-04T01:05:24-08:00",
+      "view_count": 203
     }
   ],
   "historical_pre_baseline": [
@@ -1321,8 +1347,11 @@
     }
   },
   "last_check": {
-    "at": "2026-12-03T16:54:44-08:00",
-    "label": "Dec 3, 4:54pm PT"
+    "at": "2026-12-04T08:49:52-08:00",
+    "label": "Dec 4, 8:49am PT"
   },
-  "last_check_new_ids": 0
+  "last_check_new_ids": [
+    "7715368557797805342",
+    "7715372409263492382"
+  ]
 }
