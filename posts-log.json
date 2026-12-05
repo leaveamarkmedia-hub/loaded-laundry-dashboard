@@ -1141,6 +1141,32 @@
       "posted_at": "2026-12-04",
       "posted_at_iso": "2026-12-04T01:05:24-08:00",
       "view_count": 203
+    },
+    {
+      "handle": "@kelseyterry",
+      "video_id": "7715633351612321037",
+      "url": "https://www.tiktok.com/@kelseyterry/video/7715633351612321037",
+      "noted_at": "2026-12-05",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "Week-in-life vlog (caption: just running on good vibes and caffeine this week); caption tags @Loaded Laundry; white Loaded bottle (pink 50-loads badge) poured into a cap at the washer ~0:24-0:25",
+      "rule": "default",
+      "posted_at": "2026-12-04",
+      "posted_at_iso": "2026-12-04T17:57:59-08:00",
+      "view_count": 2878
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7715727896878402847",
+      "url": "https://www.tiktok.com/@mrkecom/video/7715727896878402847",
+      "noted_at": "2026-12-05",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "AI-editor talking-head (caption: Absolutely crazy #business #sandiego #brand); PIP montage of Loaded packing/warehouse/team footage with on-screen LOADED name tags (MARK, TREVOR, ARTHUR, TROY) and white Loaded bottles throughout, including a shelf close-up of Loaded bottles with colored 50-loads badges ~0:28",
+      "rule": "no_tag",
+      "posted_at": "2026-12-05",
+      "posted_at_iso": "2026-12-05T00:04:52-08:00",
+      "view_count": 112
     }
   ],
   "historical_pre_baseline": [
@@ -1347,8 +1373,11 @@
     }
   },
   "last_check": {
-    "at": "2026-12-04T16:56:09-08:00",
-    "label": "Dec 4, 4:56pm PT"
+    "at": "2026-12-05T08:55:51-08:00",
+    "label": "Dec 5, 8:55am PT"
   },
-  "last_check_new_ids": 0
+  "last_check_new_ids": [
+    "7715633351612321037",
+    "7715727896878402847"
+  ]
 }
