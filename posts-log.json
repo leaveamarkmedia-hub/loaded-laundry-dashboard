@@ -1167,6 +1167,19 @@
       "posted_at": "2026-12-05",
       "posted_at_iso": "2026-12-05T00:04:52-08:00",
       "view_count": 112
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7716042584086367518",
+      "url": "https://www.tiktok.com/@mrkecom/video/7716042584086367518",
+      "noted_at": "2026-12-06",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "San Diego intern-search talking-head (caption: Lmk #business #sandiego #brand); on-screen text 'SEARCHING FOR A SOCIAL MEDIA intern IN SAN DIEGO'; holds white Tahitian Vanilla Loaded bottle and talks about Loaded Laundry (seven perfume-grade scents)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-05",
+      "posted_at_iso": "2026-12-05T20:26:01-08:00",
+      "view_count": 305
     }
   ],
   "historical_pre_baseline": [
@@ -1373,8 +1386,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-05T16:55:19-08:00",
-    "label": "Dec 5, 4:55pm PT"
+    "at": "2026-12-06T08:53:24-08:00",
+    "label": "Dec 6, 8:53am PT"
   },
-  "last_check_new_ids": 0
+  "last_check_new_ids": [
+    "7716042584086367518"
+  ]
 }
