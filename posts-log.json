@@ -1180,6 +1180,19 @@
       "posted_at": "2026-12-05",
       "posted_at_iso": "2026-12-05T20:26:01-08:00",
       "view_count": 305
+    },
+    {
+      "handle": "@paytonstrait",
+      "video_id": "7716393790277291278",
+      "url": "https://www.tiktok.com/@paytonstrait/video/7716393790277291278",
+      "noted_at": "2026-12-07",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "vlogmas day 6 sunday home reset; caption tags @Loaded Laundry; white Loaded Brazilian Tonka bottle (50 loads) held up at the washer then poured into a cap ~0:11-0:12",
+      "rule": "default",
+      "posted_at": "2026-12-06",
+      "posted_at_iso": "2026-12-06T19:08:52-08:00",
+      "view_count": 457
     }
   ],
   "historical_pre_baseline": [
@@ -1386,8 +1399,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-06T16:51:40-08:00",
-    "label": "Dec 6, 4:51pm PT"
+    "at": "2026-12-07T08:55:14-08:00",
+    "label": "Dec 7, 8:55am PT"
   },
-  "last_check_new_ids": 0
+  "last_check_new_ids": [
+    "7716393790277291278"
+  ]
 }
