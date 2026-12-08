@@ -1193,6 +1193,19 @@
       "posted_at": "2026-12-06",
       "posted_at_iso": "2026-12-06T19:08:52-08:00",
       "view_count": 457
+    },
+    {
+      "handle": "@kelseyterry",
+      "video_id": "7716748338707582238",
+      "url": "https://www.tiktok.com/@kelseyterry/video/7716748338707582238",
+      "noted_at": "2026-12-08",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "ordinary morning-in-my-life vlog (caption: an ordinary morning in my life); caption tags @Loaded Laundry; white Loaded bottle (pink LOADED badge) held at the washer and poured into a cap ~0:31-0:32",
+      "rule": "default",
+      "posted_at": "2026-12-07",
+      "posted_at_iso": "2026-12-07T18:04:42-08:00",
+      "view_count": 3567
     }
   ],
   "historical_pre_baseline": [
@@ -1399,8 +1412,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-07T16:59:25-08:00",
-    "label": "Dec 7, 4:59pm PT"
+    "at": "2026-12-08T09:07:59-08:00",
+    "label": "Dec 8, 9:07am PT"
   },
-  "last_check_new_ids": 0
+  "last_check_new_ids": [
+    "7716748338707582238"
+  ]
 }
