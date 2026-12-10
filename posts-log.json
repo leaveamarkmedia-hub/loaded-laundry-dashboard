@@ -1214,7 +1214,7 @@
       "noted_at": "2026-12-09",
       "source": "scheduled_check",
       "confidence": "yes",
-      "note": "12s product clip (caption: Wild #business #sandiego #brand); on-screen text 'Detergent that smells like \\$500 cologne/perfume' and 'Follow for a chance to win'; white Loaded bottle (orange label, 50 badge) on a side table and poured into a cap",
+      "note": "12s product clip (caption: Wild #business #sandiego #brand); on-screen text 'Detergent that smells like $500 cologne/perfume' and 'Follow for a chance to win'; white Loaded bottle (orange label, 50 badge) on a side table and poured into a cap",
       "rule": "no_tag",
       "posted_at": "2026-12-09",
       "posted_at_iso": "2026-12-09T14:29:18-08:00",
