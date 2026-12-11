@@ -1271,6 +1271,19 @@
       "posted_at": "2026-12-10",
       "posted_at_iso": "2026-12-10T15:35:35-08:00",
       "view_count": 139
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7717949764691660062",
+      "url": "https://www.tiktok.com/@mrkecom/video/7717949764691660062",
+      "noted_at": "2026-12-11",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "44s behind-the-scenes montage (caption: It's been a journey #business #sandiego #brand); on-screen text contrasts what people think running a small business looks like with the reality (tossed leaking batch, scent tries, late shipment, weeks of posting with barely a bottle sold); says 'a luxury laundry detergent with cologne and perfume-grade scents'; white Loaded bottles shown throughout (packing, market table, pouring)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-10",
+      "posted_at_iso": "2026-12-10T23:46:51-08:00",
+      "view_count": 138
     }
   ],
   "historical_pre_baseline": [
@@ -1477,13 +1490,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-10T16:50:44-08:00",
-    "label": "Dec 10, 4:50pm PT"
+    "at": "2026-12-11T09:22:33-08:00",
+    "label": "Dec 11, 9:22am PT"
   },
   "last_check_new_ids": [
-    "7717505214823058718",
-    "7717523177609481503",
-    "7717791277286264095",
-    "7717823167795858718"
+    "7717949764691660062"
   ]
 }
