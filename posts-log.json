@@ -1219,6 +1219,58 @@
       "posted_at": "2026-12-09",
       "posted_at_iso": "2026-12-09T14:29:18-08:00",
       "view_count": 36
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7717505214823058718",
+      "url": "https://www.tiktok.com/@mrkecom/video/7717505214823058718",
+      "noted_at": "2026-12-10",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "34s story clip (caption: That 2 am text); on-screen text about a boutique owner who washed a shirt in 'our detergent' and a customer who bought it; founder in LOADED hat talks about 'our luxury laundry detergent, called loaded'; white Loaded bottle shown and poured ~0:20",
+      "rule": "no_tag",
+      "posted_at": "2026-12-09",
+      "posted_at_iso": "2026-12-09T19:01:46-08:00",
+      "view_count": 126
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7717523177609481503",
+      "url": "https://www.tiktok.com/@mrkecom/video/7717523177609481503",
+      "noted_at": "2026-12-10",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "12s montage (caption: 😳😳😳 #business #sandiego #brand); on-screen text 'Brand so small we might send you a free bottle if you send us this post!'; people in LOADED hats holding white Loaded bottles",
+      "rule": "no_tag",
+      "posted_at": "2026-12-09",
+      "posted_at_iso": "2026-12-09T20:11:28-08:00",
+      "view_count": 62
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7717791277286264095",
+      "url": "https://www.tiktok.com/@mrkecom/video/7717791277286264095",
+      "noted_at": "2026-12-10",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "26s car talking-head (caption: Wya #business #sandiego #brand); on-screen text 'HIRING A SOCIAL MEDIA INTERN IN SAN DIEGO'; says 'We got a luxury laundry detergent brand called loaded'; holds up white Loaded bottle",
+      "rule": "no_tag",
+      "posted_at": "2026-12-10",
+      "posted_at_iso": "2026-12-10T13:31:50-08:00",
+      "view_count": 457
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7717823167795858718",
+      "url": "https://www.tiktok.com/@mrkecom/video/7717823167795858718",
+      "noted_at": "2026-12-10",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "13s packing clip (caption: 😂😂😂 #business #sandiego #brand); on-screen text 'Boys can we hype my laundry brand like it's a girls comment section'; packing and stacking white Loaded bottles into boxes",
+      "rule": "no_tag",
+      "posted_at": "2026-12-10",
+      "posted_at_iso": "2026-12-10T15:35:35-08:00",
+      "view_count": 139
     }
   ],
   "historical_pre_baseline": [
@@ -1425,10 +1477,13 @@
     }
   },
   "last_check": {
-    "at": "2026-12-09T17:13:49-08:00",
-    "label": "Dec 9, 5:13pm PT"
+    "at": "2026-12-10T16:50:44-08:00",
+    "label": "Dec 10, 4:50pm PT"
   },
   "last_check_new_ids": [
-    "7717435001087724830"
+    "7717505214823058718",
+    "7717523177609481503",
+    "7717791277286264095",
+    "7717823167795858718"
   ]
 }
