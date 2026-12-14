@@ -1297,6 +1297,19 @@
       "posted_at": "2026-12-12",
       "posted_at_iso": "2026-12-12T14:40:29-08:00",
       "view_count": 517
+    },
+    {
+      "handle": "@kelllypadua",
+      "video_id": "7718879684439674142",
+      "url": "https://www.tiktok.com/@kelllypadua/video/7718879684439674142",
+      "noted_at": "2026-12-13",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "42s 'mom of 2' vlogmas / 6 days post C-section vlog (caption: Getting in my groove as a mom of 2!! ...); caption tags @Loaded Laundry and @HALO Sleep; in the laundry room ~0:35 she lifts a white Loaded bottle (purple 50-loads badge, Bright Lavender) from the basket on the washer and pours it into the washer drawer",
+      "rule": "default",
+      "posted_at": "2026-12-13",
+      "posted_at_iso": "2026-12-13T11:55:25-08:00",
+      "view_count": 1997
     }
   ],
   "historical_pre_baseline": [
@@ -1503,8 +1516,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-13T08:57:21-08:00",
-    "label": "Dec 13, 8:57am PT"
+    "at": "2026-12-13T16:52:24-08:00",
+    "label": "Dec 13, 4:52pm PT"
   },
-  "last_check_new_ids": []
+  "last_check_new_ids": [
+    "7718879684439674142"
+  ]
 }
