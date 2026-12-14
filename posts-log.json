@@ -1310,6 +1310,19 @@
       "posted_at": "2026-12-13",
       "posted_at_iso": "2026-12-13T11:55:25-08:00",
       "view_count": 1997
+    },
+    {
+      "handle": "@paytonstrait",
+      "video_id": "7718996562629659934",
+      "url": "https://www.tiktok.com/@paytonstrait/video/7718996562629659934",
+      "noted_at": "2026-12-14",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "36s vlogmas day 13 Sunday reset vlog (caption: vlogmas day 13: happy sunday reset to all the girls who celebrate ...); caption tags @Loaded Laundry; at the top-load washer ~0:16 she holds up a white Loaded bottle (purple 50-loads badge, Brazilian Tonka, 'Laundry Detergent') over the open drum",
+      "rule": "default",
+      "posted_at": "2026-12-13",
+      "posted_at_iso": "2026-12-13T19:28:58-08:00",
+      "view_count": 1166
     }
   ],
   "historical_pre_baseline": [
@@ -1516,10 +1529,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-13T16:52:24-08:00",
-    "label": "Dec 13, 4:52pm PT"
+    "at": "2026-12-14T08:52:02-08:00",
+    "label": "Dec 14, 8:52am PT"
   },
   "last_check_new_ids": [
-    "7718879684439674142"
+    "7718996562629659934"
   ]
 }
