@@ -1323,6 +1323,19 @@
       "posted_at": "2026-12-13",
       "posted_at_iso": "2026-12-13T19:28:58-08:00",
       "view_count": 1166
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7719237791254662430",
+      "url": "https://www.tiktok.com/@mrkecom/video/7719237791254662430",
+      "noted_at": "2026-12-14",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "25s hand-delivery clip (caption: Let's find out #business #sandiego #brand); on-screen text 'Hand delivering an order in under 30 minutes'; founder packs and hand-delivers a customer's order, with LOADED shipping boxes shown while packing and at the door; says a customer asked to expedite shipping for her event and 'I hope you enjoy your detergent'",
+      "rule": "no_tag",
+      "posted_at": "2026-12-14",
+      "posted_at_iso": "2026-12-14T11:05:03-08:00",
+      "view_count": 143
     }
   ],
   "historical_pre_baseline": [
@@ -1529,10 +1542,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-14T08:52:02-08:00",
-    "label": "Dec 14, 8:52am PT"
+    "at": "2026-12-14T17:02:52-08:00",
+    "label": "Dec 14, 5:02pm PT"
   },
   "last_check_new_ids": [
-    "7718996562629659934"
+    "7719237791254662430"
   ]
 }
