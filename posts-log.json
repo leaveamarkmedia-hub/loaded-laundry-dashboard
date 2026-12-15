@@ -1336,6 +1336,19 @@
       "posted_at": "2026-12-14",
       "posted_at_iso": "2026-12-14T11:05:03-08:00",
       "view_count": 143
+    },
+    {
+      "handle": "@kelseyterry",
+      "video_id": "7719350827244113182",
+      "url": "https://www.tiktok.com/@kelseyterry/video/7719350827244113182",
+      "noted_at": "2026-12-15",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "Monday spend-the-day-with-me-as-a-mom-of-3 vlog (caption: a good coffee and spray tan to fuel my Monday); caption tags @Loaded Laundry; white Loaded bottle (pink label) held over the top-load washer in the opening hook ~0:00.3-0:00.5; says she forgot to put clothes in the dryer last night, with laundry on the floor by the washer at the end",
+      "rule": "default",
+      "posted_at": "2026-12-14",
+      "posted_at_iso": "2026-12-14T18:23:41-08:00",
+      "view_count": 3796
     }
   ],
   "historical_pre_baseline": [
@@ -1542,10 +1555,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-14T17:02:52-08:00",
-    "label": "Dec 14, 5:02pm PT"
+    "at": "2026-12-15T08:54:34-08:00",
+    "label": "Dec 15, 8:54am PT"
   },
   "last_check_new_ids": [
-    "7719237791254662430"
+    "7719350827244113182"
   ]
 }
