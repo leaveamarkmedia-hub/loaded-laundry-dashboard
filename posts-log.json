@@ -1349,6 +1349,32 @@
       "posted_at": "2026-12-14",
       "posted_at_iso": "2026-12-14T18:23:41-08:00",
       "view_count": 3796
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7720023299912256781",
+      "url": "https://www.tiktok.com/@mrkecom/video/7720023299912256781",
+      "noted_at": "2026-12-16",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "35s founder-story montage (caption: If you're building something nobody believes in, keep going); on-screen text 'in 2024 I wanted to start a laundry detergent brand', 'everyone told me it wouldn't work', 'we packed every order by hand', 'our first bottles leaked', 'we ran out of money', ending 'if you're building something nobody believes in, keep going'; shelves of orange Tide-style jugs shown early, Loaded shipping boxes while packing orders, and a white Loaded bottle (orange cap) on a counter in the closing shot; audio is music only",
+      "rule": "no_tag",
+      "posted_at": "2026-12-16",
+      "posted_at_iso": "2026-12-16T13:53:13-08:00",
+      "view_count": 84
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7720048519381290253",
+      "url": "https://www.tiktok.com/@mrkecom/video/7720048519381290253",
+      "noted_at": "2026-12-16",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "61s talking-head/screen demo (caption: I built a Jarvis that edits my videos for me); says he built a Jarvis for video editing and can tell it 'go make a video like this, but for loaded my brand', then shows the AI editing a founder-style video in Instagram edits; no Loaded bottle clearly on screen, but talks about Loaded",
+      "rule": "no_tag",
+      "posted_at": "2026-12-16",
+      "posted_at_iso": "2026-12-16T15:31:05-08:00",
+      "view_count": 57
     }
   ],
   "historical_pre_baseline": [
@@ -1555,8 +1581,11 @@
     }
   },
   "last_check": {
-    "at": "2026-12-16T08:54:38-08:00",
-    "label": "Dec 16, 8:54am PT"
+    "at": "2026-12-16T16:59:01-08:00",
+    "label": "Dec 16, 4:59pm PT"
   },
-  "last_check_new_ids": []
+  "last_check_new_ids": [
+    "7720023299912256781",
+    "7720048519381290253"
+  ]
 }
