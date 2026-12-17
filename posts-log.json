@@ -1375,6 +1375,32 @@
       "posted_at": "2026-12-16",
       "posted_at_iso": "2026-12-16T15:31:05-08:00",
       "view_count": 57
+    },
+    {
+      "handle": "@kelseyterry",
+      "video_id": "7720106996615138590",
+      "url": "https://www.tiktok.com/@kelseyterry/video/7720106996615138590",
+      "noted_at": "2026-12-17",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "67s day-in-the-life vlog (caption: I will be making weekly runs to the car wash to vacuum my car from this day forward; caption tags @Loaded Laundry); cleaning out the car and laundry, holding a white Loaded bottle in the opening shot and again near the end; product on screen + @Loaded Laundry tag",
+      "rule": "default",
+      "posted_at": "2026-12-16",
+      "posted_at_iso": "2026-12-16T19:18:01-08:00",
+      "view_count": 3875
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7720178854907677966",
+      "url": "https://www.tiktok.com/@mrkecom/video/7720178854907677966",
+      "noted_at": "2026-12-17",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "67s talking-head/screen demo (caption: Content creation is about to change forever); says he built a Jarvis for content creation and asks it to 'create me a Founder-style video for our brand loaded', then shows the AI-edited result; talks about Loaded (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-16",
+      "posted_at_iso": "2026-12-16T23:56:51-08:00",
+      "view_count": 136
     }
   ],
   "historical_pre_baseline": [
@@ -1581,11 +1607,11 @@
     }
   },
   "last_check": {
-    "at": "2026-12-16T16:59:01-08:00",
-    "label": "Dec 16, 4:59pm PT"
+    "at": "2026-12-17T08:55:59-08:00",
+    "label": "Dec 17, 8:55am PT"
   },
   "last_check_new_ids": [
-    "7720023299912256781",
-    "7720048519381290253"
+    "7720106996615138590",
+    "7720178854907677966"
   ]
 }
