@@ -1414,6 +1414,32 @@
       "posted_at": "2026-12-17",
       "posted_at_iso": "2026-12-17T11:15:55-08:00",
       "view_count": 6010
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7720556812860149005",
+      "url": "https://www.tiktok.com/@mrkecom/video/7720556812860149005",
+      "noted_at": "2026-12-18",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "18s brand-story video (caption: Why we started Loaded; overlay: The story behind our laundry detergent brand); shows the Loaded bottles (With Sage / Ingredients), labels printed and packed on the kitchen counter, street and booth scent demos; Loaded bottles on screen and talks about Loaded (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-18",
+      "posted_at_iso": "2026-12-18T00:23:32-08:00",
+      "view_count": 108
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7720557710789430541",
+      "url": "https://www.tiktok.com/@mrkecom/video/7720557710789430541",
+      "noted_at": "2026-12-18",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "22s founder-story video (caption: There was only one way to find out.; overlay: Everyone said our laundry brand would fail); says nobody's paying for fancy laundry detergent, shows the Loaded booth, samples, and bottles; Loaded bottles on screen and talks about Loaded (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-18",
+      "posted_at_iso": "2026-12-18T00:27:01-08:00",
+      "view_count": 117
     }
   ],
   "historical_pre_baseline": [
@@ -1620,10 +1646,11 @@
     }
   },
   "last_check": {
-    "at": "2026-12-17T16:52:24-08:00",
-    "label": "Dec 17, 4:52pm PT"
+    "at": "2026-12-18T08:56:31-08:00",
+    "label": "Dec 18, 8:56am PT"
   },
   "last_check_new_ids": [
-    "7720353846152695070"
+    "7720556812860149005",
+    "7720557710789430541"
   ]
 }
