@@ -1401,6 +1401,19 @@
       "posted_at": "2026-12-16",
       "posted_at_iso": "2026-12-16T23:56:51-08:00",
       "view_count": 136
+    },
+    {
+      "handle": "@amberjordannn",
+      "video_id": "7720353846152695070",
+      "url": "https://www.tiktok.com/@amberjordannn/video/7720353846152695070",
+      "noted_at": "2026-12-17",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "51s '2 hour Christmas reset' apartment reset clean-with-me (caption: full apartment reset!!; caption tags @Loaded Laundry); opens holding up the white Loaded bottle (Maldivian Coconut, 50 Loads) at ~0:00, then laundry/washer segment; product on screen + @Loaded Laundry tag",
+      "rule": "default",
+      "posted_at": "2026-12-17",
+      "posted_at_iso": "2026-12-17T11:15:55-08:00",
+      "view_count": 6010
     }
   ],
   "historical_pre_baseline": [
@@ -1607,11 +1620,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-17T08:55:59-08:00",
-    "label": "Dec 17, 8:55am PT"
+    "at": "2026-12-17T16:52:24-08:00",
+    "label": "Dec 17, 4:52pm PT"
   },
   "last_check_new_ids": [
-    "7720106996615138590",
-    "7720178854907677966"
+    "7720353846152695070"
   ]
 }
