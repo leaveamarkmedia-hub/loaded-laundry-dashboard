@@ -1466,6 +1466,19 @@
       "posted_at": "2026-12-18",
       "posted_at_iso": "2026-12-18T12:24:06-08:00",
       "view_count": 106
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7720885748332907790",
+      "url": "https://www.tiktok.com/@mrkecom/video/7720885748332907790",
+      "noted_at": "2026-12-19",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "38s founder video about his AI content team (caption: My AI content team makes 6 videos every night while I sleep; screen recording titled: How it started vs how it's going: our laundry detergent brand); shows the creator studio's inspo feed with Loaded videos and white Loaded bottles labeled Italian Riviera on screen; Loaded bottles on screen and talks about the laundry detergent brand (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-18",
+      "posted_at_iso": "2026-12-18T21:39:58-08:00",
+      "view_count": 107
     }
   ],
   "historical_pre_baseline": [
@@ -1672,11 +1685,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-18T16:57:00-08:00",
-    "label": "Dec 18, 4:57pm PT"
+    "at": "2026-12-19T09:00:36-08:00",
+    "label": "Dec 19, 9:00am PT"
   },
   "last_check_new_ids": [
-    "7720742349109759245",
-    "7720742503695125773"
+    "7720885748332907790"
   ]
 }
