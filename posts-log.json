@@ -1440,6 +1440,32 @@
       "posted_at": "2026-12-18",
       "posted_at_iso": "2026-12-18T00:27:01-08:00",
       "view_count": 117
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7720742349109759245",
+      "url": "https://www.tiktok.com/@mrkecom/video/7720742349109759245",
+      "noted_at": "2026-12-18",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "10s skit-style video (caption: We do though; overlay: Big detergent brands will never call you to say thank you); founders at a table and packing orders with Loaded bottles and stickers, then a customer opening a LOADED box at her door; Loaded bottles/box on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-18",
+      "posted_at_iso": "2026-12-18T12:23:30-08:00",
+      "view_count": 109
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7720742503695125773",
+      "url": "https://www.tiktok.com/@mrkecom/video/7720742503695125773",
+      "noted_at": "2026-12-18",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "20s order-journey video (caption: Thank you for ordering from us; overlay: What happens after you order from a small laundry brand); label printing, packing Loaded bottles by hand, taping the LOADED box, post office drop-off, doorstep delivery, and a customer opening the box; Loaded bottles on screen and talks about the small laundry brand (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-18",
+      "posted_at_iso": "2026-12-18T12:24:06-08:00",
+      "view_count": 106
     }
   ],
   "historical_pre_baseline": [
@@ -1646,11 +1672,11 @@
     }
   },
   "last_check": {
-    "at": "2026-12-18T08:56:31-08:00",
-    "label": "Dec 18, 8:56am PT"
+    "at": "2026-12-18T16:57:00-08:00",
+    "label": "Dec 18, 4:57pm PT"
   },
   "last_check_new_ids": [
-    "7720556812860149005",
-    "7720557710789430541"
+    "7720742349109759245",
+    "7720742503695125773"
   ]
 }
