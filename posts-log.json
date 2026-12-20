@@ -1685,10 +1685,8 @@
     }
   },
   "last_check": {
-    "at": "2026-12-19T09:00:36-08:00",
-    "label": "Dec 19, 9:00am PT"
+    "at": "2026-12-19T17:01:04-08:00",
+    "label": "Dec 19, 5:01pm PT"
   },
-  "last_check_new_ids": [
-    "7720885748332907790"
-  ]
+  "last_check_new_ids": []
 }
