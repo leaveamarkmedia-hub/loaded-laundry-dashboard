@@ -1479,6 +1479,45 @@
       "posted_at": "2026-12-18",
       "posted_at_iso": "2026-12-18T21:39:58-08:00",
       "view_count": 107
+    },
+    {
+      "handle": "@amberjordannn",
+      "video_id": "7721477099688660255",
+      "url": "https://www.tiktok.com/@amberjordannn/video/7721477099688660255",
+      "noted_at": "2026-12-20",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "62s evening routine vlogmas day 20/25 (caption: evening routine!! vlogmas day 20/25!!; caption tags @Loaded Laundry); at the washer holds up the white Loaded bottle (Maldivian Coconut, 50 Loads) and pours detergent in; product on screen + @Loaded Laundry tag",
+      "rule": "default",
+      "posted_at": "2026-12-20",
+      "posted_at_iso": "2026-12-20T11:54:43-08:00",
+      "view_count": 6564
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7721490955135700237",
+      "url": "https://www.tiktok.com/@mrkecom/video/7721490955135700237",
+      "noted_at": "2026-12-20",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "14s 'How it started vs how it's going' montage (caption: How it started vs how it's going #smallbusiness #laundry #startup); overlay 'How it started vs how it's going: our laundry detergent brand'; LOADED shipping boxes, truckloads of pallets, booth with white Loaded bottles; Loaded brand on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-20",
+      "posted_at_iso": "2026-12-20T12:48:29-08:00",
+      "view_count": 74
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7721530932515179789",
+      "url": "https://www.tiktok.com/@mrkecom/video/7721530932515179789",
+      "noted_at": "2026-12-20",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "25s brand-story montage (caption: We almost quit. Glad we didn't. #smallbusiness #laundry #founder); overlay 'We almost quit our laundry brand'; labels, LOADED boxes, booth, packing white Loaded bottles; talks about the laundry brand (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-20",
+      "posted_at_iso": "2026-12-20T15:23:37-08:00",
+      "view_count": 86
     }
   ],
   "historical_pre_baseline": [
@@ -1685,8 +1724,12 @@
     }
   },
   "last_check": {
-    "at": "2026-12-20T08:56:20-08:00",
-    "label": "Dec 20, 8:56am PT"
+    "at": "2026-12-20T16:56:02-08:00",
+    "label": "Dec 20, 4:56pm PT"
   },
-  "last_check_new_ids": []
+  "last_check_new_ids": [
+    "7721477099688660255",
+    "7721490955135700237",
+    "7721530932515179789"
+  ]
 }
