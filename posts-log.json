@@ -1531,6 +1531,32 @@
       "posted_at": "2026-12-21",
       "posted_at_iso": "2026-12-21T00:30:25-08:00",
       "view_count": 124
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7721837035476028685",
+      "url": "https://www.tiktok.com/@mrkecom/video/7721837035476028685",
+      "noted_at": "2026-12-21",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "27s day-in-the-life (caption: A real day as a laundry founder. #dayinthelife #smallbusiness #laundry); overlay 'What I actually do all day as a laundry founder'; label printer, packing boxes, post office run, event booth with rows of white Loaded bottles while people smell every scent, customer thank-you calls; Loaded bottles on screen + talks about being a laundry founder (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-21",
+      "posted_at_iso": "2026-12-21T11:11:27-08:00",
+      "view_count": 115
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7721899338909224205",
+      "url": "https://www.tiktok.com/@mrkecom/video/7721899338909224205",
+      "noted_at": "2026-12-21",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "21s founder story (caption: There was only one way to find out. Link in my bio to grab it on Amazon); overlay 'Everyone will tell you your idea won't work'; LOADED-branded booth tent, red table with rows of white Loaded bottles, printing labels and packing orders, street/event sampling with Loaded bottles, shelves of big-brand detergent for contrast, closes on the Loaded bottle lineup; Loaded bottles on screen + founder story about Loaded (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-21",
+      "posted_at_iso": "2026-12-21T15:13:13-08:00",
+      "view_count": 107
     }
   ],
   "historical_pre_baseline": [
@@ -1737,10 +1763,11 @@
     }
   },
   "last_check": {
-    "at": "2026-12-21T08:57:10-08:00",
-    "label": "Dec 21, 8:57am PT"
+    "at": "2026-12-21T16:56:02-08:00",
+    "label": "Dec 21, 4:56pm PT"
   },
   "last_check_new_ids": [
-    "7721671845660970254"
+    "7721837035476028685",
+    "7721899338909224205"
   ]
 }
