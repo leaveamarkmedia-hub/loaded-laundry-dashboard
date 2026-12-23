@@ -1674,6 +1674,19 @@
       "posted_at": "2026-12-22",
       "posted_at_iso": "2026-12-22T05:31:19-08:00",
       "view_count": 27
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7722294781656747278",
+      "url": "https://www.tiktok.com/@mrkecom/video/7722294781656747278",
+      "noted_at": "2026-12-22",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "26s laundromat sampling (caption: Your customers are already standing in one place. In September we took free bottles to a laundromat in San Diego...); overlay 'Your customers are already standing in one place'; boxes of white bottles outside a laundromat, Mark holding up a white Loaded bottle, customers smelling it, 'link in bio'; Loaded bottle on screen + talks about free bottles, scents and concentrated detergent (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-22",
+      "posted_at_iso": "2026-12-22T16:47:44-08:00",
+      "view_count": 8
     }
   ],
   "historical_pre_baseline": [
@@ -1880,18 +1893,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-22T08:57:12-08:00",
-    "label": "Dec 22, 8:57am PT"
+    "at": "2026-12-22T16:56:13-08:00",
+    "label": "Dec 22, 4:56pm PT"
   },
   "last_check_new_ids": [
-    "7721928794432376094",
-    "7721929130794618125",
-    "7721929621213547807",
-    "7721944022222245134",
-    "7721945204026035487",
-    "7721949102652607757",
-    "7721985611443326221",
-    "7721986222549208334",
-    "7722120470975270157"
+    "7722294781656747278"
   ]
 }
