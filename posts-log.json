@@ -1687,6 +1687,19 @@
       "posted_at": "2026-12-22",
       "posted_at_iso": "2026-12-22T16:47:44-08:00",
       "view_count": 8
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724089255097666830",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724089255097666830",
+      "noted_at": "2026-12-27",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "28s founder story (caption: Nobody has heard of your brand. That's good news. In August I asked all of San Diego if they'd heard of Loaded...); overlay 'Nobody has heard of your brand. That's good news.'; street interviews in San Diego, comment screenshots about first hearing of Loaded, 'link in bio'; talks about Loaded (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-27",
+      "posted_at_iso": "2026-12-27T12:51:12-08:00",
+      "view_count": 123
     }
   ],
   "historical_pre_baseline": [
@@ -1893,8 +1906,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-27T08:52:55-08:00",
-    "label": "Dec 27, 8:52am PT"
+    "at": "2026-12-27T17:03:35-08:00",
+    "label": "Dec 27, 5:03pm PT"
   },
-  "last_check_new_ids": []
+  "last_check_new_ids": [
+    "7724089255097666830"
+  ]
 }
