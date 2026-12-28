@@ -1700,6 +1700,45 @@
       "posted_at": "2026-12-27",
       "posted_at_iso": "2026-12-27T12:51:12-08:00",
       "view_count": 123
+    },
+    {
+      "handle": "@kelseyterry",
+      "video_id": "7724171781996580110",
+      "url": "https://www.tiktok.com/@kelseyterry/video/7724171781996580110",
+      "noted_at": "2026-12-28",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "Sunday reset vlog (caption: Sunday reset to kill all the sick germs with my favorites @Force of Nature Clean, @Mrs. Meyer's Clean Day, & @Loaded Laundry); caption tags @Loaded Laundry; white Loaded bottle (pink 50-loads badge) poured into a cap at the washer; product on screen + @Loaded Laundry tag",
+      "rule": "default",
+      "posted_at": "2026-12-27",
+      "posted_at_iso": "2026-12-27T18:11:27-08:00",
+      "view_count": 8397
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724225381611457806",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724225381611457806",
+      "noted_at": "2026-12-28",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "25s AI reels recap (caption: Waiting to learn AI isn't playing it safe. I run a laundry detergent brand...); overlay 'Waiting to learn AI isn't playing it safe'; collage of street interviews, LOADED boxes and white Loaded bottles; talks about running a laundry detergent brand (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-27",
+      "posted_at_iso": "2026-12-27T21:39:27-08:00",
+      "view_count": 119
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724237639355780365",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724237639355780365",
+      "noted_at": "2026-12-28",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "23s free-sample story (caption: Asking for free stuff isn't supporting a friend. Buying from them is. A year ago, we were giving away free detergent in Austin...); overlay 'Asking for free stuff isn't supporting a friend'; street sampling with a white Loaded bottle and boxes of bottles; Loaded bottle on screen + talks about free detergent (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-27",
+      "posted_at_iso": "2026-12-27T22:27:01-08:00",
+      "view_count": 137
     }
   ],
   "historical_pre_baseline": [
@@ -1906,10 +1945,12 @@
     }
   },
   "last_check": {
-    "at": "2026-12-27T17:03:35-08:00",
-    "label": "Dec 27, 5:03pm PT"
+    "at": "2026-12-28T08:57:11-08:00",
+    "label": "Dec 28, 8:57am PT"
   },
   "last_check_new_ids": [
-    "7724089255097666830"
+    "7724171781996580110",
+    "7724225381611457806",
+    "7724237639355780365"
   ]
 }
