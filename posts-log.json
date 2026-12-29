@@ -1739,6 +1739,19 @@
       "posted_at": "2026-12-27",
       "posted_at_iso": "2026-12-27T22:27:01-08:00",
       "view_count": 137
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724765584822373646",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724765584822373646",
+      "noted_at": "2026-12-29",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "27s free-sample story (caption: Saying no to money isn't being nice. Sometimes you're saying no to help. In August, we were giving away free detergent in La Jolla...); overlay 'Saying no to money isn't being nice'; Mark holds white detergent bottles and a box of matching bottles is shown, ending with 'link in bio'; Loaded bottles on screen + talks about free detergent (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T08:35:43-08:00",
+      "view_count": 41
     }
   ],
   "historical_pre_baseline": [
@@ -1945,8 +1958,10 @@
     }
   },
   "last_check": {
-    "at": "2026-12-28T16:52:36-08:00",
-    "label": "Dec 28, 4:52pm PT"
+    "at": "2026-12-29T08:51:06-08:00",
+    "label": "Dec 29, 8:51am PT"
   },
-  "last_check_new_ids": []
+  "last_check_new_ids": [
+    "7724765584822373646"
+  ]
 }
