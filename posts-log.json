@@ -1752,6 +1752,71 @@
       "posted_at": "2026-12-29",
       "posted_at_iso": "2026-12-29T08:35:43-08:00",
       "view_count": 41
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724784873155661069",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724784873155661069",
+      "noted_at": "2026-12-29",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "23s scent story (caption: Nobody cares about your brand until they smell it...); white Loaded-labeled detergent bottle and people smelling bottles; Loaded bottle on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T09:50:34-08:00",
+      "view_count": 111
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724808134358879501",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724808134358879501",
+      "noted_at": "2026-12-29",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "30s fitness race video (caption: We brought a foam machine to a fitness race. Zero regrets...); LOADED-branded table with white detergent bottles handed to racers; Loaded bottle on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T11:20:50-08:00",
+      "view_count": 109
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724827456347065613",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724827456347065613",
+      "noted_at": "2026-12-29",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "27s detergent story (caption: Stop looking for a new product. Fix a boring one...); tables of white Loaded detergent bottles and narration about making Loaded; Loaded bottles on screen + talks about Loaded (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T12:35:48-08:00",
+      "view_count": 102
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724846791350308109",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724846791350308109",
+      "noted_at": "2026-12-29",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "27s free-bottle story (caption: Your biggest competitor isn't another brand...); hotel worker in Austin holds and smells white Loaded bottles; Loaded bottle on screen + talks about Loaded (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T13:50:50-08:00",
+      "view_count": 94
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724870061369904397",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724870061369904397",
+      "noted_at": "2026-12-29",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "24s sellout story (caption: Selling out will feel like a win. It's actually a warning...); white Loaded bottles handed out at an event and narrator discusses selling out since starting Loaded; Loaded bottles on screen + talks about Loaded (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T15:21:08-08:00",
+      "view_count": 90
     }
   ],
   "historical_pre_baseline": [
@@ -1958,10 +2023,14 @@
     }
   },
   "last_check": {
-    "at": "2026-12-29T08:51:06-08:00",
-    "label": "Dec 29, 8:51am PT"
+    "at": "2026-12-29T16:50:43-08:00",
+    "label": "Dec 29, 4:50pm PT"
   },
   "last_check_new_ids": [
-    "7724765584822373646"
+    "7724784873155661069",
+    "7724808134358879501",
+    "7724827456347065613",
+    "7724846791350308109",
+    "7724870061369904397"
   ]
 }
