@@ -1817,6 +1817,71 @@
       "posted_at": "2026-12-29",
       "posted_at_iso": "2026-12-29T15:21:08-08:00",
       "view_count": 90
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724889459820350734",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724889459820350734",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "29s friend story (caption: Only grabbing yours isn't being a good friend...); Austin passersby smell and receive white Loaded-style detergent bottles with 50-loads badges; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T16:36:25-08:00",
+      "view_count": 156
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724917898141060365",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724917898141060365",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "26s moving story (caption: Moving cities felt like a fresh start...); white Loaded detergent bottles with 50-loads badges being delivered and packed on a dining table; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T18:26:46-08:00",
+      "view_count": 107
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724939530788261133",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724939530788261133",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "25s delayed-bottles story (caption: Our new bottles showed up two months late...); white Loaded detergent bottles packed into orders at home; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T19:50:43-08:00",
+      "view_count": 148
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7724962858567486734",
+      "url": "https://www.tiktok.com/@mrkecom/video/7724962858567486734",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "28s sidewalk sampling story (caption: Getting kicked out means you're doing it right...); Beverly Hills shoppers hold and smell white Loaded detergent bottles from a cart; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-29",
+      "posted_at_iso": "2026-12-29T21:21:14-08:00",
+      "view_count": 179
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725136825613896973",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725136825613896973",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "22s sheets demo (caption: Your sheets should smell like a five-star hotel...); white Loaded-labeled detergent bottle with 50-loads badge poured into a cap; Loaded bottle on screen + talks about Loaded (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-30",
+      "posted_at_iso": "2026-12-30T08:36:19-08:00",
+      "view_count": 50
     }
   ],
   "historical_pre_baseline": [
@@ -2023,14 +2088,14 @@
     }
   },
   "last_check": {
-    "at": "2026-12-29T16:50:43-08:00",
-    "label": "Dec 29, 4:50pm PT"
+    "at": "2026-12-30T08:49:38-08:00",
+    "label": "Dec 30, 8:49am PT"
   },
   "last_check_new_ids": [
-    "7724784873155661069",
-    "7724808134358879501",
-    "7724827456347065613",
-    "7724846791350308109",
-    "7724870061369904397"
+    "7724889459820350734",
+    "7724917898141060365",
+    "7724939530788261133",
+    "7724962858567486734",
+    "7725136825613896973"
   ]
 }
