@@ -1882,6 +1882,84 @@
       "posted_at": "2026-12-30",
       "posted_at_iso": "2026-12-30T08:36:19-08:00",
       "view_count": 50
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725156113414409485",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725156113414409485",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "23s La Jolla customer story (caption: Your biggest customer might never use your product...); white Loaded detergent bottle with 50-loads badge shown inside a washer and handed to passersby; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-30",
+      "posted_at_iso": "2026-12-30T09:51:10-08:00",
+      "view_count": 89
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725179250306764045",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725179250306764045",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "30s Austin sampling story (caption: \"Not for me\" doesn't mean you lost the customer...); white Loaded French Leather detergent bottle with 50-loads badge; people smell and receive the bottles; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-30",
+      "posted_at_iso": "2026-12-30T11:20:57-08:00",
+      "view_count": 32
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725198582269086989",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725198582269086989",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "23s founder story (caption: Laundry detergent hasn't changed in decades. So we started over...); white Loaded detergent bottles with 50-loads badges and LOADED shipping boxes; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-30",
+      "posted_at_iso": "2026-12-30T12:35:58-08:00",
+      "view_count": 27
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725217868060642574",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725217868060642574",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "28s December orders story (caption: We thought we'd get a break this month...); white Loaded detergent bottle with 50-loads badge and stacks of LOADED boxes; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-30",
+      "posted_at_iso": "2026-12-30T13:50:48-08:00",
+      "view_count": 25
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725241033163902221",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725241033163902221",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "18s team story (caption: The best part is who you build it with #laundry #detergent...); white detergent bottles handled and packed into boxes; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-30",
+      "posted_at_iso": "2026-12-30T15:20:42-08:00",
+      "view_count": 25
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725260440330112270",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725260440330112270",
+      "noted_at": "2026-12-30",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "28s shipping day story (caption: A real shipping day at Loaded. Storage unit, kitchen packing line, post office...); white Loaded detergent bottles packed into orders at home; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-30",
+      "posted_at_iso": "2026-12-30T16:36:00-08:00",
+      "view_count": 33
     }
   ],
   "historical_pre_baseline": [
@@ -2088,14 +2166,15 @@
     }
   },
   "last_check": {
-    "at": "2026-12-30T08:49:38-08:00",
-    "label": "Dec 30, 8:49am PT"
+    "at": "2026-12-30T16:48:43-08:00",
+    "label": "Dec 30, 4:48pm PT"
   },
   "last_check_new_ids": [
-    "7724889459820350734",
-    "7724917898141060365",
-    "7724939530788261133",
-    "7724962858567486734",
-    "7725136825613896973"
+    "7725156113414409485",
+    "7725179250306764045",
+    "7725198582269086989",
+    "7725217868060642574",
+    "7725241033163902221",
+    "7725260440330112270"
   ]
 }
