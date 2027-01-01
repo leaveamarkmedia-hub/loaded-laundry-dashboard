@@ -2025,6 +2025,84 @@
       "posted_at": "2026-12-31",
       "posted_at_iso": "2026-12-31T08:36:13-08:00",
       "view_count": 0
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725527292511833357",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725527292511833357",
+      "noted_at": "2026-12-31",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "23s Austin poster worker story (caption: Convincing people isn't selling...); white Loaded detergent bottles handed to a man at an Austin street fair, who smells the detergent; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-31",
+      "posted_at_iso": "2026-12-31T09:51:32-08:00",
+      "view_count": 23
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725550237514747149",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725550237514747149",
+      "noted_at": "2026-12-31",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "26s Austin sampling story with a friend's protein ice cream (caption: Helping a friend sell isn't a favor...); white Loaded detergent bottles in a cooler and one held and smelled by a man in Austin; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-31",
+      "posted_at_iso": "2026-12-31T11:20:34-08:00",
+      "view_count": 40
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725569660808121614",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725569660808121614",
+      "noted_at": "2026-12-31",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "24s San Diego sampling story (caption: Saying “I hate it” isn't being mean...); white Loaded detergent bottles offered to passersby in San Diego; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-31",
+      "posted_at_iso": "2026-12-31T12:35:56-08:00",
+      "view_count": 24
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725588943130873101",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725588943130873101",
+      "noted_at": "2026-12-31",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "19s Austin event story (caption: Your toughest critic is your best proof...); white Loaded detergent bottles on a sampling table and smelled by a man who studies wine; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-31",
+      "posted_at_iso": "2026-12-31T13:50:46-08:00",
+      "view_count": 14
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725612161942261022",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725612161942261022",
+      "noted_at": "2026-12-31",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "25s Austin home delivery story (caption: A compliment isn't proof...); white Loaded detergent bottles delivered to a customer near Austin; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-31",
+      "posted_at_iso": "2026-12-31T15:20:52-08:00",
+      "view_count": 124
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725631515194903821",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725631515194903821",
+      "noted_at": "2026-12-31",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "25s Creator outreach and sampling story (caption: Nobody is coming to sell your product for you...); white Loaded detergent bottles handed to creators and packed in boxes; Loaded bottles on screen (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-31",
+      "posted_at_iso": "2026-12-31T16:35:58-08:00",
+      "view_count": 77
     }
   ],
   "historical_pre_baseline": [
@@ -2231,14 +2309,15 @@
     }
   },
   "last_check": {
-    "at": "2026-12-31T08:51:02-08:00",
-    "label": "Dec 31, 8:51am PT"
+    "at": "2026-12-31T16:54:31-08:00",
+    "label": "Dec 31, 4:54pm PT"
   },
   "last_check_new_ids": [
-    "7725287522753957133",
-    "7725310794262482190",
-    "7725334076533509390",
-    "7725392373152271630",
-    "7725507883961486606"
+    "7725527292511833357",
+    "7725550237514747149",
+    "7725569660808121614",
+    "7725588943130873101",
+    "7725612161942261022",
+    "7725631515194903821"
   ]
 }
