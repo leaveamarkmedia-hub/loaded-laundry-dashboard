@@ -2103,6 +2103,45 @@
       "posted_at": "2026-12-31",
       "posted_at_iso": "2026-12-31T16:35:58-08:00",
       "view_count": 77
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725658700123327758",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725658700123327758",
+      "noted_at": "2027-01-01",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "28s Austin Valentine's sampling story (caption: Free is the hardest thing you'll ever sell...); people on South Congress hold white Loaded detergent bottles given out with roses; Loaded bottles on screen and detergent discussed (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-31",
+      "posted_at_iso": "2026-12-31T18:21:27-08:00",
+      "view_count": 141
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725681652118080781",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725681652118080781",
+      "noted_at": "2027-01-01",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "24s $35 detergent story (caption: Everyone told us nobody pays $35 for detergent...); white Loaded detergent bottles at sampling events and boxes of orders being packed and delivered; Loaded bottles on screen and detergent discussed (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-31",
+      "posted_at_iso": "2026-12-31T19:50:31-08:00",
+      "view_count": 73
+    },
+    {
+      "handle": "@mrkecom",
+      "video_id": "7725704900713123085",
+      "url": "https://www.tiktok.com/@mrkecom/video/7725704900713123085",
+      "noted_at": "2027-01-01",
+      "source": "scheduled_check",
+      "confidence": "yes",
+      "note": "28s L.A. sampling story (caption: Your best compliment will sound like a no...); a stranger smells a white Loaded detergent bottle and hands it back, with later scenes of sampling and deliveries; Loaded bottles on screen and detergent discussed (track_without_tag, tag not required)",
+      "rule": "no_tag",
+      "posted_at": "2026-12-31",
+      "posted_at_iso": "2026-12-31T21:20:44-08:00",
+      "view_count": 41
     }
   ],
   "historical_pre_baseline": [
@@ -2309,15 +2348,12 @@
     }
   },
   "last_check": {
-    "at": "2026-12-31T16:54:31-08:00",
-    "label": "Dec 31, 4:54pm PT"
+    "at": "2027-01-01T08:47:55-08:00",
+    "label": "Jan 1, 8:47am PT"
   },
   "last_check_new_ids": [
-    "7725527292511833357",
-    "7725550237514747149",
-    "7725569660808121614",
-    "7725588943130873101",
-    "7725612161942261022",
-    "7725631515194903821"
+    "7725658700123327758",
+    "7725681652118080781",
+    "7725704900713123085"
   ]
 }
